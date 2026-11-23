@@ -2,7 +2,6 @@
 
 A book explaining the engineering of a quadcopter that can be understood by anyone, with a specific focus on software.
 
-
 - [Hardware](./hardware.md)
 - [Electronics](./Electronics/electronics.md)
 - [Software](./software.md)

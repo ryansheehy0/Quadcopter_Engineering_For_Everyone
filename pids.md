@@ -1,0 +1,11 @@
+# PIDs
+- Explain graph. Time on X and error on Y. And example of robot driving to a setpoint.
+- P - Most important. How much power to get to your set point. High P = Oscolations and low P = no oscolations
+- D - Pushes back on P to dampen ossolations. At peak deriviative = 0 so no push back, at setpoint the derivitive is the highest so highest pushback.
+	- Move IMU away from EMF sources
+	- Need to filter gyro data with a first order sofware lowpass filter
+	- Maybe notch filter for motor and propr frequencies
+- I - If P and D can't get to setpoint bcause of persistent error. Ex. A little peble near the setpoint so P is low and driviative is 0.
+	- A motor is weaker than the others 
+	- One side of the drone is heavier limit it so it doesn't go to infinity if error never gos away.
+- For drone: Quick racing drone you want higher P, and D. For smooth drone you want lower P and D. I is there to  handle persistent errors like center of thrust and center of gravity not being exactly aligned, so you might want certain motors to put in more work than other ones.
