@@ -8,12 +8,12 @@ A book explaining the engineering of a quadcopter that can be understood by anyo
 
 ## Chapters
 - Introduction
-- Mechanical (Explain which parts I used)
-- Electrical (Which electric parts I used)
-- Controller (Explain acro vs stabalized)
-- Gyroscope
-- PIDs
-- Filtering
-- Motor mixing
-- Stabilized mode 
-- Cameras
+- Chapter 1: Hardware
+- Chapter 2: Electronics
+- Chapter 3: Controller
+- Chapter 4: Gyroscope
+- Chapter 5: PIDs
+- Chapter 6: Filtering
+- Chapter 7: Motors 
+- Chapter 8: Flying
+- Conclusion

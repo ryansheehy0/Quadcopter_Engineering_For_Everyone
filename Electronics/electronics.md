@@ -1,4 +1,6 @@
 # Electronics
+<!--Show images of which parts I used.-->
+
 The electronics for a drone are very similar to the electronics used in other robots.  
 First is the battery.  
 Depending on the size of the drone, these batteries typically range from 2S to 12S, which represents the number of cells connected in series and determines the voltage.  

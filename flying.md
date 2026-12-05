@@ -1,0 +1,37 @@
+# Flying
+- Explain line of sight vs FPV flying
+- Explain each of the controls
+	- Explain turning
+- Master the basics with drills in simulators
+	- You are rewiring your brain.
+	- Getting good at flying takes repeating drills over and over again even when it's frustrating or difficult.
+	- Your expectation should be 3 months of hard work, flying every day to get the skills to fly.
+	- Altitude
+		- Hover inside a cube
+		- Hover and yaw 4 directions
+		- Catch drone falling from a high place
+	- Moving
+		- Up and Down
+		- Left and right
+		- Forward and backwards
+	- Turning
+		- Figure 8
+		- Spinning around a pole
+		- Fly around as close to the ground as possible
+	- Slow racing
+- Knowing in detail how the flight controller works sets you up to better understand how to tune a drone to fly well.
+	- Software variables
+		- PID values
+		- Controller rate curve
+			- Max rotation rates
+			- Rotation rates near center
+			- Exponent
+		- D term filtering (Cut off frequency)
+	- Physical variables
+		- FPV camera angle
+		- Prop count, size, and pitch
+		- Motors
+		- Battery
+		- Frame
+	- Use the defaults 5in drone in FPV sims to learn to fly
+- If you're using this book to teach a class, I recommend teaching the flying alongside how the flight controller works.

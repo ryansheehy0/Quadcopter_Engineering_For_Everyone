@@ -1,6 +1,6 @@
 # Filtering
 - 2 sources of sensor noise
-	- Motor vibrations -> Notch filter
+	- Motor vibrations -> Dynamic notch filter
 	- Random noise -> Low pass filter
 		- Drone actual frequencies are 0 to 80Hz
 		- Y_t = Y_t-1 + a(X_t - Y_t-1)

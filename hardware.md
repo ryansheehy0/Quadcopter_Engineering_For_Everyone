@@ -1,7 +1,9 @@
 # Hardware
-Drones need to do two main things.  
-First, they need to apply a force against gravity to stay in the air.  
-And second, they need to be able to move around.  
+<!--Show images of which parts I used.-->
+
+Drones need to do two main things.
+First, they need to apply a force against gravity to stay in the air.
+And second, they need to be able to move around.
 
 In order to counteract gravity, all you really need is one propeller.  
 But the problem with that is that as the motor spins, it pushes against the body of the drone, causing the body to spin in the opposite direction.  
